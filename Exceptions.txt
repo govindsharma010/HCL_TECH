@@ -1,0 +1,14 @@
+In java Exceptions are Objects in java
+Exceptions are recoverable as they can be handle
+
+Errors are unrecoverable
+cannot handle e,g 1.Out of memory error - heap memory full
+2.stack overflow error
+
+
+Why Exception Handling
+-> So that flow of control dont get disrupted or break when an exception occurs
+-> If we do not handle jvm decides everything and we loose the control of the program & we need to control of our code/ program
+
+ try { have risky code}
+ catch{ have preventive code} -> take exception object as argument
