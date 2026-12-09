@@ -1,5 +1,6 @@
 package Smart_Hospital_Appointment_Management_System.src;
 
+
 public record Doctor(int id, String name, String specialization, double fee) {
     @Override
     public String toString() {

@@ -1,4 +1,5 @@
 package Smart_Hospital_Appointment_Management_System.src;
+
 import java.util.List;
 import java.util.Map;
 import java.util.Optional;
@@ -67,7 +68,7 @@ public class ReportService {
         System.out.println("\nReport Generated Successfully!");
     }
 
-     /**
+    /**
      * Two tasks run in an ExecutorService via Callable/Future (statistics + revenue),
      * then a CompletableFuture pipeline builds and prints the final report.
      */

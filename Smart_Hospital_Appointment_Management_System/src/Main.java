@@ -17,7 +17,7 @@ public class Main {
             printMenu();
             int choice = readInt();
             switch (choice) {
-                case 1 -> doctorService.displayAll();
+                case 1 -> showDoctors(doctorService);
                 case 2 -> searchDoctor(doctorService);
                 case 3 -> searchPatient(patientService);
                 case 4 -> book(appointmentService);
@@ -56,6 +56,16 @@ public class Main {
         System.out.print("Enter Your Choice: ");
     }
 
+    private static void showDoctors(DoctorService service) {
+        service.displayAll();
+        System.out.println("\n--- Doctors with consultation fee above Rs.600 ---");
+        service.print(service.feesAbove600());
+        System.out.println("\n--- Doctors sorted by consultation fee ---");
+        service.print(service.sortedByFee());
+        System.out.println("\n--- Doctor list ---");
+        service.labels().forEach(System.out::println);
+    }
+
     private static void searchDoctor(DoctorService service) {
         System.out.print("Enter Specialization: ");
         String spec = SC.nextLine();
@@ -79,9 +89,9 @@ public class Main {
         int patientId = readInt();
         System.out.print("Enter Doctor ID: ");
         int doctorId = readInt();
-        System.out.print("Enter Date (yyyy-MM-dd): ");
+        System.out.print("Enter Date: ");
         String date = SC.nextLine();
-        System.out.print("Enter Time (HH:mm): ");
+        System.out.print("Enter Time: ");
         String time = SC.nextLine();
 
         BookingResult result = service.book(patientId, doctorId, date, time);

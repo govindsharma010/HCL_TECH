@@ -1,5 +1,6 @@
 package Smart_Hospital_Appointment_Management_System.src;
 
+
 /** Sealed interface: every booking attempt ends in exactly one of these outcomes. */
 public sealed interface BookingResult
         permits BookingResult.Success, BookingResult.InvalidPatient,
